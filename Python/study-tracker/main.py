@@ -3,7 +3,7 @@ def get_valid_minutes():
         try:
             minutes = int(input("Enter minutes: "))
             if minutes <= 0:
-                print("Error: minutes should me greater than zero.")
+                print("Error: Minutes should be greater than zero.")
                 continue
             return minutes
         except ValueError:
