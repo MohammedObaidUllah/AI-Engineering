@@ -17,13 +17,22 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 **Target Completion:** June 25, 2027  
 **Duration:** 180 Days
 
-| Phase | Duration | Focus | Status |
+**Progress:** 2/180 days completed (as of December 29, 2026).
+
+[Full day-by-day syllabus and checklist](SYLLABUS.md)
+
+| Phase | Days | Focus | Status |
 |---|---|---|---|
-| 1 | Month 1 | Software Engineering Core | In Progress |
-| 2 | Month 2 | LLMs, Context Engineering & RAG | Pending |
-| 3 | Months 3–4 | Autonomous AI Agents & MCP | Pending |
-| 4 | Month 5 | Evaluations, Guardrails & LLMOps | Pending |
-| 5 | Month 6 | Capstone & Deployment | Pending |
+| 1 | 001–035 | Software engineering | In progress |
+| 2 | 036–056 | Mathematics and machine learning | Pending |
+| 3 | 057–070 | Deep learning | Pending |
+| 4 | 071–084 | LLM engineering | Pending |
+| 5 | 085–105 | Production RAG | Pending |
+| 6 | 106–126 | Agents and MCP | Pending |
+| 7 | 127–154 | Production AI and LLMOps | Pending |
+| 8 | 155–180 | Capstone and career preparation | Pending |
+
+Milestones: backend API (35), ML project (55), deep learning project (70), LLM app (84), Documentation Assistant (105), GitHub Engineering Agent (126), Customer Support and Operations Platform (180).
 
 ## Technology Stack
 
@@ -34,6 +43,9 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 
 ### Planned Technologies
 
+- NumPy, Pandas, scikit-learn, PyTorch
+- Hugging Face, FAISS
+- Redis, OpenTelemetry, GitHub Actions
 - FastAPI
 - Pydantic
 - PostgreSQL and pgvector
@@ -66,10 +78,14 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 ```text
 AI-Engineering/
 ├── README.md
+├── SYLLABUS.md
 ├── learning-logs/
 │   ├── day-001.md
 │   └── day-002.md
 ├── Python/
+│   ├── collections/
+│   │   ├── group_by_length.py
+│   │   └── word_frequencies.py
 │   ├── study-tracker/
 │   │   ├── README.md
 │   │   └── main.py
@@ -95,7 +111,9 @@ AI-Engineering/
 - Test applications against edge cases.
 - Participate in technical mock interviews.
 - Document mistakes, improvements, and lessons learned.
-- Review progress regularly.
+- Review progress regularly with weekly syllabus audits and spaced revision.
+- Track theory, independent implementation, testing and assessment in daily logs.
+- Begin job applications before Day 180.
 
 ## Roadmap Reference
 
