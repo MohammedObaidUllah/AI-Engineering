@@ -53,6 +53,7 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 | Project | Description | Status |
 |---|---|---|
 | [Study Session Tracker](Python/study-tracker/) | Python CLI application for recording and managing study sessions | Completed |
+| [Text Analyzer](Python/text-analyzer/) | Python CLI tool for text normalization, word counts, frequencies, and word-length statistics | Completed |
 
 ### Planned Portfolio Projects
 
@@ -66,19 +67,25 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 AI-Engineering/
 ├── README.md
 ├── learning-logs/
+│   ├── day-001.md
+│   └── day-002.md
 ├── Python/
-│   └── study-tracker/
+│   ├── study-tracker/
+│   │   ├── README.md
+│   │   └── main.py
+│   └── text-analyzer/
+│       ├── README.md
 │       └── main.py
 └── projects/
 ```
 
-## Learning Progress
 
-**Days completed:** 1/180
+## Learning Progress
 
 | Day | Date | Topics | Learning Log |
 |---|---|---|---|
 | 001 | Dec 28, 2026 | AI Engineering & Python Foundations | [Day 001](learning-logs/day-001.md) |
+| 002 | Dec 29, 2026 | Python data structures, text processing, complexity analysis, Text Analyzer, testing & mock interview | [Day 002](learning-logs/day-002.md) |
 
 ## Learning Methodology
 
