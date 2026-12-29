@@ -32,7 +32,21 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 | 7 | 127–154 | Production AI and LLMOps | Pending |
 | 8 | 155–180 | Capstone and career preparation | Pending |
 
-Milestones: backend API (35), ML project (55), deep learning project (70), LLM app (84), Documentation Assistant (105), GitHub Engineering Agent (126), Customer Support and Operations Platform (180).
+### Milestones and early career preparation
+
+| Day | Target | Milestone |
+|---|---|---|
+| 014 | Jan 10 | Initial technical résumé |
+| 028 | Jan 24 | GitHub portfolio and V1 progress review |
+| 035 | Jan 31 | V1: minimal AI Documentation Assistant — FastAPI, PostgreSQL, basic retrieval with citations, one Python tool and evaluation |
+| 055 | Feb 20 | End-to-end ML project |
+| 070 | Mar 7 | Deep learning mini-project review |
+| 084 | Mar 21 | V2: improved LLM application and measured comparison with V1 |
+| 105 | Apr 11 | V3: Intelligent Documentation Assistant — hybrid retrieval, reranking, enterprise ingestion and access controls |
+| 126 | May 2 | AI GitHub Engineering Agent |
+| 180 | Jun 25 | AI Customer Support and Operations Platform |
+
+Start applying to suitable roles from February onward while continuing the curriculum. V1 targets a free or low-cost deployment; a reproducible local Docker demo is acceptable if live deployment is impractical. All milestone dates are targets, not guarantees of employment or mastery.
 
 ## Technology Stack
 
@@ -41,7 +55,11 @@ Milestones: backend API (35), ML project (55), deep learning project (70), LLM a
 - Python
 - Git and GitHub
 
-### Planned Technologies
+### V1 stack (planned)
+
+Python, FastAPI, Pydantic, PostgreSQL, Gemini API (subject to free-tier availability), simple keyword retrieval, pure-Python tool calling, pytest, JSON evaluation script and Docker. No agent framework or vector database is required for V1.
+
+### Later Technologies (planned)
 
 - NumPy, Pandas, scikit-learn, PyTorch
 - Hugging Face, FAISS
@@ -69,7 +87,7 @@ Milestones: backend API (35), ML project (55), deep learning project (70), LLM a
 
 ### Planned Portfolio Projects
 
-1. **Intelligent Documentation Assistant** — Hybrid RAG system with citations, reranking, and evaluation.
+1. **Intelligent Documentation Assistant** — Living project: V1 (Day 35) simple retrieval, citations and tool calling; V2 (Day 84) stronger LLM integration; V3 (Day 105) hybrid RAG, reranking, enterprise data ingestion, access controls and evaluations.
 2. **AI GitHub Engineering Agent** — MCP-powered agent with tool calling and human-in-the-loop approval.
 3. **AI Customer Support and Operations Platform** — End-to-end AI application with retrieval, agents, evaluations, and deployment.
 
@@ -111,9 +129,12 @@ AI-Engineering/
 - Test applications against edge cases.
 - Participate in technical mock interviews.
 - Document mistakes, improvements, and lessons learned.
-- Review progress regularly with weekly syllabus audits and spaced revision.
-- Track theory, independent implementation, testing and assessment in daily logs.
-- Begin job applications before Day 180.
+- Reserve every seventh day for lighter revision, remediation and assessment; no new heavy modules.
+- Track completion separately from topic proficiency: L0 (pending), L1 (foundation), L2 (application), L3 (production); record evidence and revision needs in daily logs.
+- Review topics after 1, 7 and 30 days, and revise the syllabus only at weekly audits based on actual progress.
+- Learn framework-independent fundamentals before adding libraries; use realistic data, repeatable tests, evaluation metrics and failure cases.
+- Prefer free/low-cost tooling and iterate on a living project instead of accumulating disconnected demos.
+- Prepare résumé and portfolio early; begin suitable job applications from February onward.
 
 ## Roadmap Reference
 
