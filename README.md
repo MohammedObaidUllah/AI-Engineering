@@ -17,7 +17,7 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 **Target Completion:** June 25, 2027  
 **Duration:** 180 Days
 
-**Progress:** 2/180 days completed (as of December 29, 2026).
+**Progress:** 3/180 days completed (as of December 30, 2026).
 
 [Full day-by-day syllabus and checklist](SYLLABUS.md)
 
@@ -84,6 +84,7 @@ Python, FastAPI, Pydantic, PostgreSQL, Gemini API (subject to free-tier availabi
 |---|---|---|
 | [Study Session Tracker](Python/study-tracker/) | Python CLI application for recording and managing study sessions | Completed |
 | [Text Analyzer](Python/text-analyzer/) | Python CLI tool for text normalization, word counts, frequencies, and word-length statistics | Completed |
+| [Student Grade Analyzer](Python/collections/grade_analyzer.py) | Student averages, topper, pass filtering, class average and deep-copy backups | Completed |
 
 ### Planned Portfolio Projects
 
@@ -99,11 +100,15 @@ AI-Engineering/
 ├── SYLLABUS.md
 ├── learning-logs/
 │   ├── day-001.md
-│   └── day-002.md
+│   ├── day-002.md
+│   └── day-003.md
 ├── Python/
 │   ├── collections/
 │   │   ├── group_by_length.py
-│   │   └── word_frequencies.py
+│   │   ├── word_frequencies.py
+│   │   ├── grade_analyzer.py
+│   │   ├── valid_anagram.py
+│   │   └── group_anagrams.py
 │   ├── study-tracker/
 │   │   ├── README.md
 │   │   └── main.py
@@ -120,6 +125,18 @@ AI-Engineering/
 |---|---|---|---|
 | 001 | Dec 28, 2026 | AI Engineering & Python Foundations | [Day 001](learning-logs/day-001.md) |
 | 002 | Dec 29, 2026 | Python data structures, text processing, complexity analysis, Text Analyzer, testing & mock interview | [Day 002](learning-logs/day-002.md) |
+| 003 | Dec 30, 2026 | Tuples, copying, comprehensions, Grade Analyzer, anagram problems and complexity | [Day 003](learning-logs/day-003.md) |
+
+### Proficiency tracking
+
+L0 — Pending; L1 — Foundation; L2 — Application; L3 — Production. Completion is separate from proficiency.
+
+| Day 003 topic | Current level (provisional) |
+|---|---|
+| Tuples, comprehensions and frequency counting | L2 |
+| Grade Analyzer and assertion testing | L2 |
+| Shallow/deep copy, hash collisions and complexity analysis | L1 |
+| Group Anagrams (guided implementation) | L1 |
 
 ## Learning Methodology
 
