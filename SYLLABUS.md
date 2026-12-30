@@ -1,6 +1,6 @@
 # 180-day AI Engineering syllabus
 
-December 28, 2026 – June 25, 2027. Revised applied AI engineering curriculum; not an exhaustive audit of the original external checklist. Days 1–2 completed; remaining topics planned, not mastered.
+December 28, 2026 – June 25, 2027. Revised applied AI engineering curriculum; not an exhaustive audit of the original external checklist. Days 1–3 completed; remaining topics planned, not mastered.
 
 For each day: explain concepts, implement independently, test edge cases, record evidence and interview feedback in the daily log. Review after 1, 7 and 30 days; audit gaps every seventh day and remediate before dependent topics. Practice DSA and communication daily; start job applications before completion. Keep the dates as targets, not proof of mastery.
 
@@ -45,7 +45,10 @@ For each day: explain concepts, implement independently, test edge cases, record
 
 - [x] Day 001 (2026-12-28): AI engineering and Python foundations
 - [x] Day 002 (2026-12-29): Collections, complexity, Text Analyzer
-- [ ] Day 003 (2026-12-30): Tuples, mutability, identity, shallow/deep copy, comprehensions; verify Day 2 understanding
+- [x] Day 003 (2026-12-30): Tuples, mutability, identity, shallow/deep copy, comprehensions; verify Day 2 understanding
+  - L2 (provisional): tuples, comprehensions, frequency counting, Grade Analyzer and assertion testing.
+  - L1 (provisional): shallow/deep copy explanations, hash collisions, auxiliary space analysis and Group Anagrams (guided).
+  - Evidence: [Day 003 learning log](learning-logs/day-003.md); Grade Analyzer and both anagram exercises. Reassess revision gaps before raising proficiency.
 - [ ] Day 004 (2026-12-31): Functions, scope, closures, arguments, decorators and recursion (small examples)
 - [ ] Day 005 (2027-01-01): Iterators, generators, functional programming; independent exercises
 - [ ] Day 006 (2027-01-02): Exceptions, files, JSON, CSV, pathlib; add persistence to a small CLI
