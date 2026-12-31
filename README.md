@@ -17,7 +17,7 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 **Target Completion:** June 25, 2027  
 **Duration:** 180 Days
 
-**Progress:** 3/180 days completed (as of December 30, 2026).
+**Progress:** 4/180 days completed (2.22%, as of December 31, 2026).
 
 [Full day-by-day syllabus and checklist](SYLLABUS.md)
 
@@ -101,14 +101,16 @@ AI-Engineering/
 ├── learning-logs/
 │   ├── day-001.md
 │   ├── day-002.md
-│   └── day-003.md
+│   ├── day-003.md
+│   └── day-004.md
 ├── Python/
 │   ├── collections/
 │   │   ├── group_by_length.py
 │   │   ├── word_frequencies.py
 │   │   ├── grade_analyzer.py
 │   │   ├── valid_anagram.py
-│   │   └── group_anagrams.py
+│   │   ├── group_anagrams.py
+│   │   └── fibonacci.py
 │   ├── study-tracker/
 │   │   ├── README.md
 │   │   └── main.py
@@ -126,6 +128,7 @@ AI-Engineering/
 | 001 | Dec 28, 2026 | AI Engineering & Python Foundations | [Day 001](learning-logs/day-001.md) |
 | 002 | Dec 29, 2026 | Python data structures, text processing, complexity analysis, Text Analyzer, testing & mock interview | [Day 002](learning-logs/day-002.md) |
 | 003 | Dec 30, 2026 | Tuples, copying, comprehensions, Grade Analyzer, anagram problems and complexity | [Day 003](learning-logs/day-003.md) |
+| 004 | Dec 31, 2026 | Functions, scope, closures, decorators, recursion, Fibonacci and mock interview | [Day 004](learning-logs/day-004.md) |
 
 ### Proficiency tracking
 
@@ -137,6 +140,13 @@ L0 — Pending; L1 — Foundation; L2 — Application; L3 — Production. Comple
 | Grade Analyzer and assertion testing | L2 |
 | Shallow/deep copy, hash collisions and complexity analysis | L1 |
 | Group Anagrams (guided implementation) | L1 |
+
+| Day 004 topic | Current level (provisional) |
+|---|---|
+| Functions, scope and argument handling | L2 |
+| Closures and decorators | L2 |
+| Recursion and Fibonacci implementation | L2 |
+| Recursive complexity analysis | L1 |
 
 ## Learning Methodology
 
