@@ -1,6 +1,6 @@
 # 180-day AI Engineering syllabus
 
-December 28, 2026 – June 25, 2027. Revised applied AI engineering curriculum; not an exhaustive audit of the original external checklist. Days 1–4 completed; remaining topics planned, not mastered.
+December 28, 2026 – June 25, 2027. Revised applied AI engineering curriculum; not an exhaustive audit of the original external checklist. Days 1–5 completed; remaining topics planned, not mastered.
 
 For each day: explain concepts, implement independently, test edge cases, record evidence and interview feedback in the daily log. Review after 1, 7 and 30 days; audit gaps every seventh day and remediate before dependent topics. Practice DSA and communication daily; start job applications before completion. Keep the dates as targets, not proof of mastery.
 
@@ -53,7 +53,10 @@ For each day: explain concepts, implement independently, test edge cases, record
   - L2 (provisional): functions, argument handling, closures, decorators and recursive implementations.
   - L1 (provisional): recursive complexity analysis; revise exact call counts and asymptotic bounds.
   - Evidence: [Day 004 learning log](learning-logs/day-004.md); recursive sum and Fibonacci exercises, edge-case testing and six-question mock interview.
-- [ ] Day 005 (2027-01-01): Iterators, generators, functional programming; independent exercises
+- [x] Day 005 (2027-01-01): Iterators, generators, functional programming; independent exercises
+  - L2 (provisional): functional programming, generator implementation, Two Sum and complexity.
+  - L1 (provisional): iterator protocol and exhaustion; revise precise definitions.
+  - Evidence: [Day 005 learning log](learning-logs/day-005.md); independent exercises, three reported passing Two Sum tests and five-question mock interview.
 - [ ] Day 006 (2027-01-02): Exceptions, files, JSON, CSV, pathlib; add persistence to a small CLI
 - [ ] Day 007 (2027-01-03): RECOVERY — assess Python, review Git fetch/pull/merge/rebase with a sandbox history, resolve pending gaps
 - [ ] Day 008 (2027-01-04): Classes, objects, constructors, encapsulation
