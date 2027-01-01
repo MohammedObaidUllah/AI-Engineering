@@ -17,7 +17,7 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 **Target Completion:** June 25, 2027  
 **Duration:** 180 Days
 
-**Progress:** 4/180 days completed (2.22%, as of December 31, 2026).
+**Progress:** 5/180 days completed (2.78%, as of January 1, 2027).
 
 [Full day-by-day syllabus and checklist](SYLLABUS.md)
 
@@ -102,7 +102,8 @@ AI-Engineering/
 │   ├── day-001.md
 │   ├── day-002.md
 │   ├── day-003.md
-│   └── day-004.md
+│   ├── day-004.md
+│   └── day-005.md
 ├── Python/
 │   ├── collections/
 │   │   ├── group_by_length.py
@@ -110,10 +111,13 @@ AI-Engineering/
 │   │   ├── grade_analyzer.py
 │   │   ├── valid_anagram.py
 │   │   ├── group_anagrams.py
-│   │   └── fibonacci.py
+│   │   ├── fibonacci.py
+│   │   └── two_sum.py
 │   ├── functions/
 │   │   ├── decorator.py
-│   │   └── recursion.py
+│   │   ├── recursion.py
+│   │   ├── functional_practice.py
+│   │   └── generator.py
 │   ├── study-tracker/
 │   │   ├── README.md
 │   │   └── main.py
@@ -132,6 +136,7 @@ AI-Engineering/
 | 002 | Dec 29, 2026 | Python data structures, text processing, complexity analysis, Text Analyzer, testing & mock interview | [Day 002](learning-logs/day-002.md) |
 | 003 | Dec 30, 2026 | Tuples, copying, comprehensions, Grade Analyzer, anagram problems and complexity | [Day 003](learning-logs/day-003.md) |
 | 004 | Dec 31, 2026 | Functions, scope, closures, decorators, recursion, Fibonacci and mock interview | [Day 004](learning-logs/day-004.md) |
+| 005 | Jan 1, 2027 | Iterators, generators, functional programming, Two Sum and mock interview | [Day 005](learning-logs/day-005.md) |
 
 ### Proficiency tracking
 
@@ -150,6 +155,13 @@ L0 — Pending; L1 — Foundation; L2 — Application; L3 — Production. Comple
 | Closures and decorators | L2 |
 | Recursion and Fibonacci implementation | L2 |
 | Recursive complexity analysis | L1 |
+
+| Day 005 topic | Current level (provisional) |
+|---|---|
+| Lambda, map, filter, reduce | L2 |
+| Generators | L2 |
+| Iterator protocol and exhaustion | L1 |
+| Two Sum and complexity | L2 |
 
 ## Learning Methodology
 
