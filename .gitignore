@@ -21,3 +21,6 @@ __pycache__/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# JSON
+Python/study-tracker/study_sessions.json
