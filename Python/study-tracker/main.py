@@ -1,3 +1,22 @@
+import json
+from pathlib import Path
+
+FILE_PATH = Path(__file__).with_name("study_sessions.json")
+
+def load_sessions():
+    if FILE_PATH.exists():
+        try:
+            with open(FILE_PATH, "r") as file:
+                return json.load(file)
+        except json.JSONDecodeError:
+            raise SystemExit("Error: The study sessions file contains invalid JSON.")
+
+    return []
+
+def save_sessions(sessions):
+    with open(FILE_PATH, "w") as file:
+        json.dump(sessions, file, indent=4)
+
 def get_valid_minutes():
     while True:
         try:
@@ -39,7 +58,7 @@ def total_minutes(sessions):
     return sum(session["minutes"] for session in sessions)
 
 def main():
-    sessions = []
+    sessions = load_sessions()
     while True:
 
         print("--- Study Session Tracker ---")
@@ -54,6 +73,7 @@ def main():
 
         if choice == "1":
             add_sessions(sessions)
+            save_sessions(sessions)
         elif choice == "2":
             display_sessions(sessions)
         elif choice == "3":
