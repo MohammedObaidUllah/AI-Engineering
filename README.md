@@ -138,7 +138,6 @@ AI-Engineering/
 | 003 | Dec 30, 2026 | Tuples, copying, comprehensions, Grade Analyzer, anagram problems and complexity | [Day 003](learning-logs/day-003.md) |
 | 004 | Dec 31, 2026 | Functions, scope, closures, decorators, recursion, Fibonacci and mock interview | [Day 004](learning-logs/day-004.md) |
 | 005 | Jan 1, 2027 | Iterators, generators, functional programming, Two Sum and mock interview | [Day 005](learning-logs/day-005.md) |
-
 | 006 | Jan 2, 2027 | Exceptions, files, JSON, CSV, pathlib and CLI persistence | [Day 006](learning-logs/day-006.md) |
 
 ### Proficiency tracking
