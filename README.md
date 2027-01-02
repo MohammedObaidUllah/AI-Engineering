@@ -17,7 +17,7 @@ A structured, hands-on journey towards becoming an AI Engineer, focusing on soft
 **Target Completion:** June 25, 2027  
 **Duration:** 180 Days
 
-**Progress:** 5/180 days completed (2.78%, as of January 1, 2027).
+**Progress:** 6/180 days completed (3.33%, as of January 2, 2027).
 
 [Full day-by-day syllabus and checklist](SYLLABUS.md)
 
@@ -82,7 +82,7 @@ Python, FastAPI, Pydantic, PostgreSQL, Gemini API (subject to free-tier availabi
 
 | Project | Description | Status |
 |---|---|---|
-| [Study Session Tracker](Python/study-tracker/) | Python CLI application for recording and managing study sessions | Completed |
+| [Study Session Tracker](Python/study-tracker/) | Python CLI application for recording and managing study sessions with JSON persistence and invalid-JSON handling | Completed |
 | [Text Analyzer](Python/text-analyzer/) | Python CLI tool for text normalization, word counts, frequencies, and word-length statistics | Completed |
 | [Student Grade Analyzer](Python/collections/grade_analyzer.py) | Student averages, topper, pass filtering, class average and deep-copy backups | Completed |
 
@@ -103,7 +103,8 @@ AI-Engineering/
 │   ├── day-002.md
 │   ├── day-003.md
 │   ├── day-004.md
-│   └── day-005.md
+│   ├── day-005.md
+│   └── day-006.md
 ├── Python/
 │   ├── collections/
 │   │   ├── group_by_length.py
@@ -138,6 +139,8 @@ AI-Engineering/
 | 004 | Dec 31, 2026 | Functions, scope, closures, decorators, recursion, Fibonacci and mock interview | [Day 004](learning-logs/day-004.md) |
 | 005 | Jan 1, 2027 | Iterators, generators, functional programming, Two Sum and mock interview | [Day 005](learning-logs/day-005.md) |
 
+| 006 | Jan 2, 2027 | Exceptions, files, JSON, CSV, pathlib and CLI persistence | [Day 006](learning-logs/day-006.md) |
+
 ### Proficiency tracking
 
 L0 — Pending; L1 — Foundation; L2 — Application; L3 — Production. Completion is separate from proficiency.
@@ -162,6 +165,11 @@ L0 — Pending; L1 — Foundation; L2 — Application; L3 — Production. Comple
 | Generators | L2 |
 | Iterator protocol and exhaustion | L1 |
 | Two Sum and complexity | L2 |
+
+| Day 006 topic | Current level (provisional) |
+|---|---|
+| JSON persistence, file modes and path handling (guided implementation and testing) | L2 |
+| Exception handling and CSV | L1 |
 
 ## Learning Methodology
 
